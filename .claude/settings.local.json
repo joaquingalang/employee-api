@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\L-JOAQUIN\\\\Documents\\\\Projects\\\\Terminal\\\\employee-api\" -Recurse -Force)",
+      "Bash(Select-Object FullName)",
+      "Bash(Head -100)"
+    ]
+  }
+}
